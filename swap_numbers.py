@@ -1,8 +1,5 @@
 def swap(a, b):
-    temp = a
-    a = b
-    b = temp
-    return (a, b)
+    return (b, a)
 
 # Example usage:
 num1 = 5
